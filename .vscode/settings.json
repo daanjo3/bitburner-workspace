@@ -1,0 +1,15 @@
+{
+	"editor.formatOnSave": true,
+	"editor.codeActionsOnSave": {
+		"source.fixAll.biome": "explicit",
+		"source.organizeImports.biome": "explicit"
+	},
+	"[json,ts,js]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"bitburnerSync.autoSync": true,
+	"bitburnerSync.autoStart": true,
+	"bitburnerSync.syncDirectory": "src",
+	"bitburnerSync.fileExtensions": [".msg", ".lit", ".ts", ".txt", ".json"],
+	"bitburnerSync.exclude": ["**/*.test.ts"]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "bitburner",
+	"description": "Bitburner workspace",
+	"scripts": {
+		"fmt": "biome check --fix",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [
+		"bitburner"
+	],
+	"author": "Daan Meijers",
+	"packageManager": "pnpm@10.29.3",
+	"devDependencies": {
+		"@biomejs/biome": "2.6.10",
+		"typescript": "^7.0.2"
+	}
+}

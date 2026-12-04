@@ -1,0 +1,5 @@
+src/
+node_modules/
+local/
+NetscriptDefinitions.d.ts
+NetscriptGlobals.d.ts
